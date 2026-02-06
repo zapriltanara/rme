@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --sage-light: #F0F4EF;
+  --sage-medium: #A8B7A3;
+  --terracotta-muted: #E5B1A1;
+  --slate-warm: #64748B;
+}
+
+@layer components {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .card-shadow {
+    box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+  }
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  }
+  .sidebar-active {
+    background-color: #4A90E2;
+  }
+
+  /* Adding some helper classes for the colors defined in :root if needed */
+  .bg-sage-light { background-color: var(--sage-light); }
+  .text-sage-medium { color: var(--sage-medium); }
+  .text-terracotta-muted { color: var(--terracotta-muted); }
+  .text-slate-warm { color: var(--slate-warm); }
+}
+
+body {
+  @apply font-sans bg-hub-bg text-slate-700;
+}
